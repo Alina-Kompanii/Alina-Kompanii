@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Alina! 👋
 
-<!--
-**Alina-Kompanii/Alina-Kompanii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
+Junior C# developer. I create desktop applications and study web development.
 
-Here are some ideas to get you started:
+## My skills
+- C# / .NET WinForms
+- Git / GitHub
+- Working with databases (SQLite)
+- Visual Studio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My projects
+- [babywear-marketplace](link) — online children's clothing store on WinForms (44 forms)
