@@ -10,4 +10,4 @@ Junior C# developer. I create desktop applications and study web development.
 - Visual Studio
 
 ## My projects
-- [babywear-marketplace](link) — online children's clothing store on WinForms (44 forms)
+- [[babywear-marketplace](link)](https://github.com/Alina-Kompanii/babywear-marketplace) — online children's clothing store on WinForms (44 forms)
